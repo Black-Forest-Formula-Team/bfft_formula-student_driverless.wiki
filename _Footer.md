@@ -1,4 +1,4 @@
-[[Home|Welcome-to-Black-Forest-Formula-Team---Formula-Student-Driverless-Wiki!]] *|* 
+[[Home]] *|* 
 [[About]] *|*
 [[Project|Autonomous_Setup]] *|*
 [[Setup Guide|Setting_up_AD_System]] *|*
