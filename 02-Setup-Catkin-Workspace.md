@@ -5,14 +5,14 @@ mkdir -p ~/catkin_ws/src
 ```
 
 ## Clone packages into src folder inside workspace
-Due to the structure of ROS, functionalities are structured in packages. The following packages need to be installed to be able to use all functionalities of the system. If you only need to visualize data from CAN-bus you can skip everything related to the realsense SDK from Intel referring to the cameras. 
+Due to the structure of ROS, functionalities are structured in packages. The following packages need to be installed to be able to use all functionalities of the system. If you only need to visualize data from CAN-bus you can skip everything related to the Realsense SDK from Intel referring to the cameras. 
 
 * [ros_canopen](https://github.com/ros-industrial/ros_canopen): Forward incoming and outgoing CAN Messages to and from ROS topics, interface between logic and CAN-hardware.
 ```
 cd ~/catkin_ws/src/
 git clone https://github.com/ros-industrial/ros_canopen.git
 ```
-* [Realsense Wrapper for ROS](https://github.com/IntelRealSense/realsense-ros): Communication with Intel 3D cameras, we are using two Intel D455 cameras
+* [Realsense Wrapper for ROS](https://github.com/IntelRealSense/realsense-ros): Communication with Intel 3D cameras, we are using two Intel D455 cameras. After cloning the repository make sure to do the adjustments mentioned in [[Realsense SDK on AGX|02 Realsense SDK on AGX]]
 ```
 cd ~/catkin_ws/src/
 git clone https://github.com/IntelRealSense/realsense-ros.git
