@@ -1,4 +1,32 @@
+## Create Catkin Workspace
 Create folder structure for catkin workspace
 ```
 mkdir -p ~/catkin_ws/src
 ```
+
+## Clone packages into src folder inside workspace
+Due to the structure of ROS, functionalities are structured in packages. The following packages need to be installed to be able to use all functionalities of the system. If you only need to visualize data from CAN-bus you can skip everything related to the realsense SDK from Intel referring to the cameras. 
+
+* [ros_canopen](https://github.com/ros-industrial/ros_canopen): Forward incoming and outgoing CAN Messages to and from ROS topics, interface between logic and CAN-hardware.
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/ros-industrial/ros_canopen.git
+```
+* [Realsense Wrapper for ROS](https://github.com/IntelRealSense/realsense-ros): Communication with Intel 3D cameras, we are using two Intel D455 cameras
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/IntelRealSense/realsense-ros.git
+sudo apt-get install ros-melodic-ddynamic-reconfigure
+```
+* [bfft_CAN_msgs_to_ROS_topic](https://github.com/Black-Forest-Formula-Team/bfft_CAN_msgs_to_ROS_topic): Decode incoming CAN messages and publish them to corresponding topics
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/Black-Forest-Formula-Team/bfft_CAN_msgs_to_ROS_topic.git
+```
+* [bfft_rosdata_to_database](https://github.com/Black-Forest-Formula-Team/bfft_rosdata_to_database): Take data recorded in [ROSBAGS](https://wiki.ros.org/rosbag) (internal data format) and export it into CSV files (one per topic). Use CSV files for data visualization purpose
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/Black-Forest-Formula-Team/bfft_rosdata_to_database.git
+```
+
+For more input please refer to the [Catkin Docs](https://wiki.ros.org/catkin/workspaces)
