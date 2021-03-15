@@ -23,8 +23,10 @@ On the following pages you will find a detailed description how to setup our sys
 You will need a host pc with Ubuntu 18.04 (or 20.04 with a little hack) in order to flash the AGX. First, install the [NVIDIA SDK Manager](https://docs.nvidia.com/sdk-manager/download-run-sdkm/index.html) on the host pc. Now, create a NVIDIA account if you don't have one already. Login and run the SDK Manager [Link](https://docs.nvidia.com/sdk-manager/download-run-sdkm/index.html). Refer to the manual inside the AGX delivery box on how to set it into a flashable state. Make sure to add the Cuda libs (and others you might need) via SSH after flashing the AGX with the Jetpack software.
 
 Now that the basic Jetpack is set up on the AGX we need to install all custom libraries we will use in order to get the system running. This process is described on the following pages:
-1. [[Library Installations for Python and ROS|01 Installation Libraries for Workspace (Python and ROS)]]
-2. [[ROS Melodic Installation |01 Installation ROS 1 Melodic]]
-3. [[01 Installation Libraries for Workspace (Python and ROS)]]
-4. [[01 Installation Libraries for Workspace (Python and ROS)]]
+1. [[Intel Kernel Patch and Open CV for AGX|01 Kernel Patch and Open_CV for Tegra on AGX]]
+2. [[Library Installations for Python and ROS|01 Installation Libraries for Workspace (Python and ROS)]]
+3. [[ROS Melodic Installation |01 Installation ROS 1 Melodic]]
+
+When the installation described on these pages worked accordingly, you are now all set for the actual workspace setup as described here:
+* [[Setup Catkin Workspace|02 Setup Catkin Workspace]]
  
