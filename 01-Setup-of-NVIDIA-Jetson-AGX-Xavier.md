@@ -1,13 +1,18 @@
+## Preconditions & Current Setup
+Our setup includes the Jetson AGX, two D455 cameras, one IMU from Genesys (ADMA Slim) as well as several CAN-Sensors and actors (for example two motors, inverters, wheelspeed sensors, BMS, ...) as can be seen in the image below.
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/bfft_autonomous_driving_setup_20210311.png" width=1000>
+</p>
 
-### Preconditions & Current Setup
-Software
+### Hardware
+* [NVIDIA Jetson AGX Xavier](https://elinux.org/Jetson_AGX_Xavier) with 32 GB RAM, upgraded 512 GB SSD and upgraded Intel Wifi 8265 
+* [Intel D455 Cameras (x2)](https://www.intelrealsense.com/depth-camera-d455/)
+* [Genesys Adma Slim IMU](https://www.genesys-offenburg.de/en/products/adma-slim-mini-gnssinertial-system/)
+* [Some kind of CAN Transceiver and DB9 connectors]()
+
+### Software
 * Ubuntu 18.04 LTS
 * Python 3.X
 * ROS 1 Melodic
 * JetPack 4.4
 
-Hardware
-* [NVIDIA Jetson AGX Xavier](https://elinux.org/Jetson_AGX_Xavier) with 32 GB RAM, upgraded 512 GB SSD and upgraded Intel Wifi 8265 
-* [Intel D455 Cameras (x2)](https://www.intelrealsense.com/depth-camera-d455/)
-* [Genesys Adma Slim IMU](https://www.genesys-offenburg.de/en/products/adma-slim-mini-gnssinertial-system/)
-* [Some kind of CAN Transceiver and DB9 connectors]()
