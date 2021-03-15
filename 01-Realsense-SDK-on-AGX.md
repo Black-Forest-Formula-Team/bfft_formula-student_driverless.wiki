@@ -1,7 +1,7 @@
 ## Installation
 ### Preconditions
 You will need to have the Realsense Kernel Patch [Link|] for the AGX as well as the open_cv lib for Tegra installed before taking the next steps.
-Next, follow the steps described in [02 Setup Catkin Workspace]
+Next, follow the steps described in [[02 Setup Catkin Workspace]]
 
 ## Setup
 Connect Intel D455 or similar Intel camera via USB3.0 (make sure that you use a 3.0 cable...). To check if ROS Realsense SDK works accordingly try out:
