@@ -1,6 +1,6 @@
 ## Installation
 ### Preconditions
-You will need to have the Realsense Kernel Patch [Link|] for the AGX as well as the open_cv lib for Tegra installed before taking the next steps.
+You will need to have the Realsense Kernel Patch for the AGX as well as the open_cv lib for Tegra installed [[Link|01 Kernel Patch and Open_CV for Tegra on AGX]] before taking the next steps.
 Next, follow the steps described in [[02 Setup Catkin Workspace]]
 
 ## Setup
