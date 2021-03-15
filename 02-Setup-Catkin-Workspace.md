@@ -30,3 +30,5 @@ git clone https://github.com/Black-Forest-Formula-Team/bfft_rosdata_to_database.
 ```
 
 For more input please refer to the [Catkin Docs](https://wiki.ros.org/catkin/workspaces)
+
+After downloading these packages and installing the corresponding libraries and dependancies you can move on to the [[build process|03 Build Process Catkin Workspace]]!
