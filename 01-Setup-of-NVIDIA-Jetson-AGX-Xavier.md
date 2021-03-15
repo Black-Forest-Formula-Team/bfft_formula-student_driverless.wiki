@@ -17,3 +17,11 @@ Our setup includes the Jetson AGX, two D455 cameras, one IMU from Genesys (ADMA 
 * JetPack 4.4
 
 On the following pages you will find a detailed description how to setup our system communicating manly via CAN-bus (sensors and actors) and USB3.0 (cameras).
+
+
+## Initial Setup of NVIDIA Jetson AGX Xavier
+You will need a host pc with Ubuntu 18.04 (or 20.04 with a little hack) in order to flash the AGX. First, install the [NVIDIA SDK Manager](https://docs.nvidia.com/sdk-manager/download-run-sdkm/index.html) on the host pc. Now, create a NVIDIA account if you don't have one already. Login and run the SDK Manager [Link](https://docs.nvidia.com/sdk-manager/download-run-sdkm/index.html). Refer to the manual inside the AGX delivery box on how to set it into a flashable state. Make sure to add the Cuda libs (and others you might need) via SSH after flashing the AGX with the Jetpack software.
+
+Now that the basic Jetpack is set up on the AGX we need to install all custom libraries we will use in order to get the system running. This process is described on the following pages:
+[[]]
+ 
