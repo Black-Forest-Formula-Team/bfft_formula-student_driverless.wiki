@@ -1,5 +1,5 @@
 ## Kernel Patch to use D455 IMU
-Scroll down to: Building from Source using Native Backend
+Scroll down to: [Building from Source using Native Backend](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation_jetson.md)
 
 Clone librealsense SDK:
 ```
