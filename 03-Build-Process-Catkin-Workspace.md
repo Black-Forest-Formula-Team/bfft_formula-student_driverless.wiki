@@ -1,1 +1,12 @@
-TBD
+## Build Process
+Now we are able to build the workspace (if we have all libraries installed) with the packages downloaded above. 
+```
+catkin_make
+```
+If a library is missing make sure to install it via ```sudo apt-get install ros-melodic-libraryname``` if its a ROS library or via ```pip3 install libraryname``` if its a python3 lib.
+
+Source setup file to be able to execute ros commands from every terminal
+```
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
