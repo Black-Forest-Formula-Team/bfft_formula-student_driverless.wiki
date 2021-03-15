@@ -1,6 +1,27 @@
 ## Kernel Patch to use D455 IMU
 Scroll down to: Building from Source using Native Backend
 
+Clone librealsense SDK:
+```
+cd
+git clone https://github.com/IntelRealSense/librealsense.git
+cd librealsense/scripts
+```
+This will take some time to install from source:
+```
+sh patch-realsense-ubuntu-L4T.sh  
+```
+Follow instruction of [Intel for Ubuntu Installation](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md):
+```
+cd ~/librealsense
+sudo apt-get install git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev -y
+./scripts/setup_udev_rules.sh  
+mkdir build && cd build  
+cmake .. -DBUILD_EXAMPLES=true -DCMAKE_BUILD_TYPE=release -DFORCE_RSUSB_BACKEND=false -DBUILD_WITH_CUDA=true && make -j$(($(nproc)-1)) && sudo make install
+```
+
+Now you should be able to run ```realsense-viewer``` to verify the correct installation!
+
 ## Install Open_CV for Tegra
 Following the steps of [Elinux](https://elinux.org/Jetson/Installing_OpenCV):
 ```
