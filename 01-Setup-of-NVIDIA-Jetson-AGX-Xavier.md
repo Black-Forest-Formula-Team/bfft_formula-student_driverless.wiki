@@ -16,3 +16,4 @@ Our setup includes the Jetson AGX, two D455 cameras, one IMU from Genesys (ADMA 
 * ROS 1 Melodic
 * JetPack 4.4
 
+On the following pages you will find a detailed description how to setup our system communicating manly via CAN-bus (sensors and actors) and USB3.0 (cameras).
