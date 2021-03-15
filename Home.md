@@ -2,4 +2,4 @@
 
 You can find relevant information to this and sub-repositories of our team in this wiki by clicking on the pages to your right side. Feel free to reach out if anything is unclear or missing :-)
 
-This repository lays the foundation for the future developments of autonomous features of the Black Forest Formula Team located in Offenburg. You can find an overview to get started in this ReadMe, for more information we suggest to refer to the [Wiki](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/wiki) you can find in this Repo.
+This repository lays the foundation for the future developments of autonomous features of the Black Forest Formula Team located in Offenburg. You can find an overview to get started in this ReadMe, for more information we suggest to refer to the [Wiki Pages](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/wiki) you can find on the side bar or footer.
