@@ -1,1 +1,6 @@
-TBD
+### Additional and mandatory Libraries and Tools
+* [Bagpy for Python 3](https://pypi.org/project/bagpy/)
+
+
+## Good to know
+If a library is missing make sure to install it via ```sudo apt-get install ros-melodic-libraryname``` if its a ROS library or via ```pip3 install libraryname``` if its a python3 lib.
