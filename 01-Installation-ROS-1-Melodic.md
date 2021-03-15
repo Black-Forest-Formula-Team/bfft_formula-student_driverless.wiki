@@ -1,1 +1,24 @@
-TBD
+## ROS Overview
+[ROS](https://en.wikipedia.org/wiki/Robot_Operating_System) is the short form of Robot Operating System and resembles an open-source framework. Based on the Publish-Subscriber (Observer) pattern, it uses different nodes to communicate with a Master (in contrast to [ROS2](https://roboticsbackend.com/ros1-vs-ros2-practical-overview/).
+
+For our system we use ROS Melodic which is an LTS version getting support until [05.2023](https://wiki.ros.org/Distributions) and providing ARM64 support as well as running on Ubuntu 18.04. To get used to ROS it is recommended to practice using examples like [Turtlebot](https://wiki.ros.org/Robots/TurtleBot). We are tied to Ubuntu 18.04 since the NVIDIA Jetpack SDK is not supporting Ubuntu 20.04 at the time of this writing (03.2021). A migration to ROS2 is planned in the future and depents higly on the support of drivers and libraries.
+
+## ROS Installation
+
+Following the instructions given in the [ROS Docs](https://wiki.ros.org/melodic/Installation/Ubuntu)
+```
+* sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+* sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+* sudo apt update
+```
+```
+* sudo apt install ros-melodic-desktop-full
+* echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
+* source ~/.bashrc
+```
+```
+* sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential
+* sudo apt install python-rosdep
+* sudo rosdep init
+* rosdep update
+```
