@@ -2,4 +2,4 @@
 [[About]] *|*
 [[Project|Project Autonomous System]] *|*
 [[Setup Guide|02 Setup NVIDIA Jetson AGX Xavier]] *|*
-[[Data Visualization|Data Vis]] *|*
+[[Data Visualization|06 Data Visualization of ROSBAGs and CSVs using Tableau]] *|*
