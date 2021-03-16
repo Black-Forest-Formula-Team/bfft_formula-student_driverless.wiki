@@ -15,5 +15,6 @@ In order to connect two or more cameras like the D455 you need to modify the set
 **SCREENSHOT TBD**
 
 ![ROSBAG to CSV](demo/start-multi-camera-node.gif)
+
 After saving the modified launch file you can now start the ROS camera node via ```roslaunch realsense2_camera rs_multiple_devices.launch```
 
