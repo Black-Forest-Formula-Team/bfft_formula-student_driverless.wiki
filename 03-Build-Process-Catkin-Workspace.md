@@ -10,3 +10,7 @@ Source setup file to be able to execute ros commands from every terminal
 echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
+
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/demo/build-catkin-ws.gif" width=1000>
+</p>
