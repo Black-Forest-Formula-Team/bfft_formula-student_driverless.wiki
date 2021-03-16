@@ -93,5 +93,6 @@ Make sure to add the path to open_cv and cv_bridge to the ROS path by adjusting 
 In our case this means adding the installation path (open_cv is installed on the SSD) like the following:
 Changing the line:
 * ```set(_include_dirs "include;/usr/include;/usr/include/opencv")```
+
 to:
 * ```set(_include_dirs "include;/usr/include;/SSD_512/opencv-3.4.4")```
