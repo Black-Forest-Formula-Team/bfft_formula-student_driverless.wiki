@@ -3,3 +3,5 @@
 2.1 Update relevant packages
 3. Optimize Automation
 4. Optimize Data Visualization Pipeline
+5. Code Coverage (Unit Tests, ...)
+6. CI Pipeline
