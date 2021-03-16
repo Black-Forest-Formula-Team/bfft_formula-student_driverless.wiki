@@ -46,3 +46,12 @@ Follow part 2 of the already mentioned [Tutorial](https://medium.com/@ramin.naba
 * Pin 31 - TX
 
 Be aware that you will need a 120 Ohm resistor on each side when working with CAN bus and longer cable length. For very short cables it might work without one.
+
+## Test CAN Setup
+By running the following command after doing the setup stated above you should be able to see incoming CAN messages if you have a sensor connected.
+```roslaunch bfft_can_bus_msgs_to_ros_topic CAN_to_Topic.launch```
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/demo/start-CAN-bus-recording.gif" width=1000>
+</p>
+
+If you don't have a CAN-sensor at hand you can also you ```candump can0``` ([Link](http://manpages.ubuntu.com/manpages/bionic/man1/candump.1.html)) to simulate signals coming in.
