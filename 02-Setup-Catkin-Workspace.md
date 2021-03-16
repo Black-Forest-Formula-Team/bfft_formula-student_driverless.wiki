@@ -31,4 +31,9 @@ git clone https://github.com/Black-Forest-Formula-Team/bfft_rosbag_data_conversi
 
 For more input please refer to the [Catkin Docs](https://wiki.ros.org/catkin/workspaces)
 
+When going into the source folder of the workspace (```cd ~/catkin_ws/src ```) it should look like this:
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/catkin_ws_built.png" width=1000>
+</p>
+
 After downloading these packages and installing the corresponding libraries and dependancies you can move on to the [[build process|03 Build Process Catkin Workspace]]!
