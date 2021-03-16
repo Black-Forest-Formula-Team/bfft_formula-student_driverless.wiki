@@ -91,9 +91,14 @@ sudo ldconfig
 ## Adding open_CV to ROS Path to be found by Realsense SDK
 Make sure to add the path to open_cv and cv_bridge to the ROS path by adjusting the file ```/opt/ros/melodic/share/cv_bridge/cmake/cv_bridgeConfig.cmake``` as described [here](https://github.com/ros-perception/vision_opencv/issues/345).
 In our case this means adding the installation path (open_cv is installed on the SSD) like the following:
-
-Changing the line:
+```
+cd /opt/ros/melodic/share/cv_bridge/cmake
+sudo vim cv_bridgeConfig.cmake
+```
+Now press ```i``` to be able to manipulate the file. Next, change the following line:
 * ```set(_include_dirs "include;/usr/include;/usr/include/opencv")```
 
 to:
 * ```set(_include_dirs "include;/usr/include;/SSD_512/opencv-3.4.4")```
+
+After doing so press Esc and then type ```:wq``` and Enter to save the file.
