@@ -11,7 +11,7 @@ A pointcloud displayed in [Gazebo](https://wiki.ros.org/gazebo) should show up.
 
 
 ## Multiple Camera Setup
-In order to connect two or more cameras like the D455 you need to modify the setup file ```rs_multiple_devices.launch``` XX 
+In order to connect two or more cameras like the D455 you need to modify the setup file ```rs_multiple_devices.launch``` by adding the serial numbers of your camera(s). To find out what they are you can easily use the ```realsense-viewer``` and click on "info".
 
 ![Multiple devices](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/rs_multiple_devices.png)
 
