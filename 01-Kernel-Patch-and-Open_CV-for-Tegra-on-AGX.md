@@ -87,3 +87,10 @@ echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib/" >> ~/.bashrc
 source ~/.bashrc
 sudo ldconfig
 ```
+
+Make sure to add the path to open_cv and cv_bridge to the ROS path by adjusting the file ```/opt/ros/melodic/share/cv_bridge/cmake/cv_bridgeConfig.cmake``` as described [here](https://github.com/ros-perception/vision_opencv/issues/345).
+In our case this means adding the installation path (open_cv is installed on the SSD) like the following:
+Changing the line:
+* ```set(_include_dirs "include;/usr/include;/usr/include/opencv")```
+to:
+* ```set(_include_dirs "include;/usr/include;/SSD_512/opencv-3.4.4")```
