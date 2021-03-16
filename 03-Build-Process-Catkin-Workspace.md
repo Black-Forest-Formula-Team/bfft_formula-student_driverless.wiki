@@ -17,5 +17,5 @@ source ~/.bashrc
 
 After doing so, the catkin workspace (```cd ~/catkin_ws```) should look accordingly:
 <p align="center">
-  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/catkin_ws_built.png" width=1000>
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/catkin_ws_built.png" width=500>
 </p>
