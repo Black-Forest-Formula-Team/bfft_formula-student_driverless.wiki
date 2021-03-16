@@ -13,7 +13,7 @@ A pointcloud displayed in [Gazebo](https://wiki.ros.org/gazebo) should show up.
 ## Multiple Camera Setup
 In order to connect two or more cameras like the D455 you need to modify the setup file ```rs_multiple_devices.launch``` XX 
 
-![Multiple devices](img/rs_multiple_devices.png)
+![Multiple devices](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/rs_multiple_devices.png)
 
 After saving the modified launch file you can now start the ROS camera node via ```roslaunch realsense2_camera rs_multiple_devices.launch```
 
