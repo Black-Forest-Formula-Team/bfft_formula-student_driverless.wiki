@@ -11,3 +11,7 @@ rostopic echo /imu/imu_data
 rostopic echo /imu/gps_data
 ```
 It is possible to get a list of all available topics by typing ```rostopic list```.
+
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/demo/listen-to-ROS-topics.gif" width=1000>
+</p>
