@@ -102,3 +102,7 @@ to:
 * ```set(_include_dirs "include;/usr/include;/SSD_512/opencv-3.4.4")```
 
 After doing so press Esc and then type ```:wq``` and Enter to save the file.
+
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/add_open_cv_path_to_ROS.png" width=1000>
+</p>
