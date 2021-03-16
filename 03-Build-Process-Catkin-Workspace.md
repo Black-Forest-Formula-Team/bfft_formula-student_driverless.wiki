@@ -14,3 +14,8 @@ source ~/.bashrc
 <p align="center">
   <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/demo/build-catkin-ws.gif" width=1000>
 </p>
+
+After doing so, the catkin workspace (```cd ~/catkin_ws```) should look accordingly:
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/catkin_ws_built.png" width=1000>
+</p>
