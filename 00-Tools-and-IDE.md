@@ -10,6 +10,9 @@ We suggest using the following extensions for ROS package development and debugg
 * Python
 * view-readme
 
+### Tips using VSCode
+* ```Ctrl```+```Shift```+```V``` for opening the ReadMe Preview
+
 ## Python3 Extensions
 * mypy
 * pylint
