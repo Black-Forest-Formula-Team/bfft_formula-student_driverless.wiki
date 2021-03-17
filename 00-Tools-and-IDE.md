@@ -20,13 +20,16 @@ We suggest using the following extensions for ROS package development and debugg
 
 ## Python3 Extensions
 ### Static Code Analysis
-* [mypy](http://mypy-lang.org/)
-Run ```mypy path/to/file.py``` to see what hints you are missing
+* [mypy](http://mypy-lang.org/) ```pip3 install mypy```
 
-* pylint
+Run ```mypy path/to/file.py``` to see what hints you are missing and list violations of PEP484
+
+* [pylint](https://pypi.org/project/pylint/) ```pip3 install pylint```
+
 Run ```pylint path/to/file.py``` or ```black path/to/package``` to get a list of PEP8 violations to see what can be improved
 
-* [black](https://github.com/psf/black)
+* [black](https://github.com/psf/black) ```pip3 install git+git://github.com/psf/black```
+
 Run ```black path/to/package``` to auto-refactor the code to common style guidelines
 
 To be Continued...
