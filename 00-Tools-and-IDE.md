@@ -10,4 +10,9 @@ We suggest using the following extensions for ROS package development and debugg
 * Python
 * view-readme
 
+## Python3 Extensions
+* mypy
+* pylint
+* [black](https://github.com/psf/black)
+
 To be Continued...
