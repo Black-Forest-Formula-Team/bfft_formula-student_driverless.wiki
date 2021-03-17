@@ -19,7 +19,7 @@ We suggest using the following extensions for ROS package development and debugg
 * ```Tab```+```Tab``` doing it twice in a short time shows possible inputs
 
 ## Python3 Extensions
-* mypy
+* [mypy](http://mypy-lang.org/)
 * pylint
 * [black](https://github.com/psf/black)
 
