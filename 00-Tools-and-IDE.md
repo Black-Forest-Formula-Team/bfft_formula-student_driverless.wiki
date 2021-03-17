@@ -19,8 +19,14 @@ We suggest using the following extensions for ROS package development and debugg
 * ```Tab```+```Tab``` doing it twice in a short time shows possible inputs
 
 ## Python3 Extensions
+### Static Code Analysis
 * [mypy](http://mypy-lang.org/)
+Run ```mypy path/to/file.py``` to see what hints you are missing
+
 * pylint
+Run ```pylint path/to/file.py``` or ```black path/to/package``` to get a list of PEP8 violations to see what can be improved
+
 * [black](https://github.com/psf/black)
+Run ```black path/to/package``` to auto-refactor the code to common style guidelines
 
 To be Continued...
