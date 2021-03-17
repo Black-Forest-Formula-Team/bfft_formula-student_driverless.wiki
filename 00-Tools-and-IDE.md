@@ -13,6 +13,11 @@ We suggest using the following extensions for ROS package development and debugg
 ### Tips using VSCode
 * ```Ctrl```+```Shift```+```V``` for opening the ReadMe Preview
 
+
+### Tips using the Terminal
+* ```Ctrl```+```C``` for closing/exiting running processes
+* ```Tab```+```Tab``` doing it twice in a short time shows possible inputs
+
 ## Python3 Extensions
 * mypy
 * pylint
