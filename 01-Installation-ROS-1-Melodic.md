@@ -22,3 +22,7 @@ Following the instructions given in the [ROS Docs](https://wiki.ros.org/melodic/
 * sudo rosdep init
 * rosdep update
 ```
+
+
+## Install ROS1 Melodic using (only) Python3
+If you have troubles with the Python2/3 setup below you might try out this installation guide using only Python3 in your catkin_ws ([Link](https://www.miguelalonsojr.com/blog/robotics/ros/python3/2019/08/20/ros-melodic-python-3-build.html))
