@@ -2,10 +2,10 @@ To avoid that all commands have to be executed manually one after another, they 
 Altogether four bashscripts with the following names were written:
 
 
-> 1. recordROSBAG.sh
-> 2. rosbagToCSV.sh
-> 3. startROS.sh
-> 4. stopROS.sh 
+> 1. [recordROSBAG.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/recordROSBAG.sh)
+> 2. [rosbagToCSV.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/rosbagToCSV.sh)
+> 3. [startROS.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/startROS.sh)
+> 4. [stopROS.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/stopROS.sh)
 
 ***
 
@@ -84,7 +84,7 @@ echo "Bash Script ROS END"
 ```
 
 
-[BFFT Scripts](https://github.com/Black-Forest-Formula-Team/bfft_scripts)
+BFFT Scripts
 
 
 <p align="center">
