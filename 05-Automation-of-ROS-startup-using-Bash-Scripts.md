@@ -7,7 +7,9 @@ Altogether four bashscripts with the following names were written:
 > 3. startROS.sh
 > 4. stopROS.sh 
 
-In the following the respective task is explained and the code is shown:
+***
+
+### respective task and code
 
 **recordROSBAG.sh**
 
