@@ -82,7 +82,9 @@ echo "Bash Script ROS END"
 
 ## http://ros-users.122217.n3.nabble.com/Kill-all-running-ros-processes-td763356.html
 ```
+In order to make the scripts executable, the permissions must be adjusted. this is done via:
 
+`chmod a+x path/filename.sh`
 
 BFFT Scripts
 
