@@ -13,7 +13,8 @@ In the following the respective task is explained and the code is shown:
 
 The Script starts recording of the .csv files
 
-```#! /bin/bash
+```
+#! /bin/bash
 
 ## follow instructions to setup: https://linuxhandbook.com/run-shell-script/
 
@@ -21,13 +22,15 @@ echo 'Starting Recording of CSV File. Parameters need to be adjusted in launch f
 
 cd /SSD_512/bagfiles && rosbag record -a 
 #--pid=/tmp/rosbag_process.pid 
-echo "Bash Script ROS END"```
+echo "Bash Script ROS END"
+```
 
 **rosbagToCSV.sh**
 
 The Script starts the launch file for conversion of ROSBAG to CSV files 
 
-```#! /bin/bash
+```
+#! /bin/bash
 
 ## follow instructions to setup: https://linuxhandbook.com/run-shell-script/
 
@@ -36,14 +39,16 @@ echo 'Starting launch file for conversion of ROSBAG to CSV files (one per topic)
 roslaunch bfft_data_conversion ROSBAG_to_CSV.launch
 #wait $P1 $P2
 
-echo "Bash Script ROS END"```
+echo "Bash Script ROS END"
+```
 
 
 **startROS**
 
 The Script starts the ROS Core and launch file for the Data collection.
 
-```#! /bin/bash
+```
+#! /bin/bash
 
 ## follow instructions to setup: https://linuxhandbook.com/run-shell-script/
 
@@ -55,7 +60,8 @@ cd /SSD_512/bagfiles && rosbag record -a &
 P2=$!
 wait $P1 $P2
 
-echo "Bash Script ROS END"```
+echo "Bash Script ROS END"
+```
 
 **stopROS**
 
@@ -72,7 +78,8 @@ kill -INT `cat /tmp/myroslaunch.pid`
 
 echo "Bash Script ROS END"
 
-## http://ros-users.122217.n3.nabble.com/Kill-all-running-ros-processes-td763356.html```
+## http://ros-users.122217.n3.nabble.com/Kill-all-running-ros-processes-td763356.html
+```
 
 
 [BFFT Scripts](https://github.com/Black-Forest-Formula-Team/bfft_scripts)
