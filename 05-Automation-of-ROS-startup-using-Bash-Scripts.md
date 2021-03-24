@@ -9,7 +9,7 @@ Altogether four bashscripts with the following names were written:
 
 ***
 
-### respective task and code
+### Respective task and code
 
 **recordROSBAG.sh**
 
