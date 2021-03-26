@@ -12,6 +12,6 @@ The requirement is to use a powerful but user-friendly tool so that the followin
 
 
 ### Data Sources 
-<p align="center">
-  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau data source.png" width=300>
+<p align="left">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau data source.png" width=500>
 </p>
