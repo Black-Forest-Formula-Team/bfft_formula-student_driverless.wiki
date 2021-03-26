@@ -11,4 +11,5 @@ The requirement is to use a powerful but user-friendly tool so that the followin
 * Location Map
 
 
-### Data Source 
+### Data Sources 
+![Tableau Data Sources](img/tableau data source.png)
