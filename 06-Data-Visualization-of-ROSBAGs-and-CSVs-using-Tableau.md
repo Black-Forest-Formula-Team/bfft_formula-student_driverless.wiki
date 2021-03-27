@@ -18,15 +18,34 @@ In our case, it is also important to filter out exactly the data that is relevan
 
 **TBD ERRORS**
 
-<p align="left">
-  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau data source.png" width=500>
-</p>
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau data source.png)
+
  
 ### Data Preprocessing
+Since Tableau UNIX cannot display Timestamp natively in milliseconds, some steps must be taken to display them in UTC Datetime.
 
+ 
 
+1. create calculating field "Time_calc_imu":
+Converts ticks to the internal time format 'yyy-MM-dd HH:mm:ss' without milliseconds.
 
+```
+DATEPARSE ( "yyyy-MM-dd HH:mm:ss", STR(DATEADD('second',int([Time (imu-imu_data.csv)]),#1970-01-01#)) )
+```
 
+2. creation calculating field "Time_Milliseconds
+Takes the timestamp and extracts the milliseconds. 
+
+```
+TRIM( SPLIT( Str([Time (imu-imu_data.csv)]), ".", -1 ) )
+```
+
+3. creation of calculating field "Time_Milliseconds
+Merges the time format and the milliseconds. 
+
+```
+DATEPARSE ( "yyyy-MM-dd HH:mm:ss.SSSSSSS", str([Time_calc_imu])+'.'+[Time_Milliseconds] )
+```
 
 ### Tableau Dashboard
 
