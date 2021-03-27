@@ -4,7 +4,7 @@ After creating the PowerShell Scripts with its links, we are able to easily star
 
 GIFS of windows 
 
-### endROS
+### stopROS
 
 
 ### getData 
