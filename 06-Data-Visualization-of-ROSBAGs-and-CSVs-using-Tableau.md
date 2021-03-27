@@ -47,6 +47,9 @@ Merges the time format and the milliseconds.
 DATEPARSE ( "yyyy-MM-dd HH:mm:ss.SSSSSSS", str([Time_calc_imu])+'.'+[Time_Milliseconds] )
 ```
 
+The section data sources in Tableau should now look like this for each CSV input:
+![tableau_data_sources](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_sources.PNG)
+
 ### Tableau Dashboard
 
 
