@@ -11,15 +11,24 @@ In our case, it is also important to filter out exactly the data that is relevan
 * Acceleration in X, Y, Z
 * Rate angular velocity in X, Y, Z
 * Unknown CAN IDs
-* Location Map
+* Location Map in Long, Lat
 
 
 ### Data Sources 
+
+**TBD ERRORS**
+
 <p align="left">
   <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau data source.png" width=500>
 </p>
+ 
+### Data Preprocessing
+
+
+
 
 
 ### Tableau Dashboard
+
 
 TBD
