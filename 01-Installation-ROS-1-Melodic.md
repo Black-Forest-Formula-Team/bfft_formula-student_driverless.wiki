@@ -11,7 +11,14 @@ Following the instructions given in the [ROS Docs](https://wiki.ros.org/melodic/
 * sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
 * sudo apt update
 ```
+
 ```
+* sudo apt install ros-melodic-desktop-full
+```
+
+Now, in order to later be able to control the AGX via SSH one-liner make sure to add the source actions at the top of the .bashrc file by executing ```sudo gedit ~/.bashrc```. An editor should open an you should see the file. Now add the following two lines (marked in red) at the top of the file in order to be able to execute ROS commands from every shell you open in the future:
+![bashrc_file_ROS_source_workspace](img/bashrc_file_ROS_source_workspace.png)
+
 * sudo apt install ros-melodic-desktop-full
 * echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
 * source ~/.bashrc
