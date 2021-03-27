@@ -51,7 +51,7 @@ echo "Bash Script ROS END"
 
 **stopROS**
 
-The Script ends all ROS-related processes, including the recording.
+The Script ends all ROS-related processes, including the recording, extracts the relevant data from ROSBAGs and converts it to CSV file format.
 
 ```
 #!/bin/bash
