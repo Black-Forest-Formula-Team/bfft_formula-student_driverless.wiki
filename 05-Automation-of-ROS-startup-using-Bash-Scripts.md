@@ -2,30 +2,14 @@ To avoid that all commands have to be executed manually one after another, they 
 Altogether four bashscripts with the following names were written:
 
 
-1. [recordROSBAG.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/recordROSBAG.sh)
-2. [rosbagToCSV.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/rosbagToCSV.sh)
-3. [startROS.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/startROS.sh)
-4. [stopROS.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/stopROS.sh)
+1. [rosbagToCSV.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/rosbagToCSV.sh)
+2. [startROS.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/startROS.sh)
+3. [stopROS.sh](https://github.com/Black-Forest-Formula-Team/bfft_scripts/blob/master/stopROS.sh)
 
 ***
 
 ### Respective task and code
 
-**recordROSBAG.sh**
-
-The Script starts recording of the .csv files
-
-```
-#! /bin/bash
-
-## follow instructions to setup: https://linuxhandbook.com/run-shell-script/
-
-echo 'Starting Recording of CSV File. Parameters need to be adjusted in launch file.'
-
-cd /SSD_512/bagfiles && rosbag record -a 
-#--pid=/tmp/rosbag_process.pid 
-echo "Bash Script ROS END"
-```
 
 **rosbagToCSV.sh**
 
