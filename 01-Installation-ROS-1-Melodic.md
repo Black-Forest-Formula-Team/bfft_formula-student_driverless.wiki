@@ -17,6 +17,7 @@ Following the instructions given in the [ROS Docs](https://wiki.ros.org/melodic/
 ```
 
 Now, in order to later be able to control the AGX via SSH one-liner make sure to add the source actions at the top of the .bashrc file by executing ```sudo gedit ~/.bashrc```. An editor should open an you should see the file. Now add the following two lines (marked in red) at the top of the file in order to be able to execute ROS commands from every shell you open in the future:
+
 ![bashrc_file_ROS_source_workspace](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/bashrc_file_ROS_source_workspace.png)
 
 * sudo apt install ros-melodic-desktop-full
