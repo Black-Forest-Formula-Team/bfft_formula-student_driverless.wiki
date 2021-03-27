@@ -20,10 +20,7 @@ Now, in order to later be able to control the AGX via SSH one-liner make sure to
 
 ![bashrc_file_ROS_source_workspace](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/bashrc_file_ROS_source_workspace.png)
 
-* sudo apt install ros-melodic-desktop-full
-* echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
-* source ~/.bashrc
-```
+Now continue to install the other ROS tools:
 ```
 * sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential
 * sudo apt install python-rosdep
