@@ -33,14 +33,14 @@ Converts ticks to the internal time format 'yyy-MM-dd HH:mm:ss' without millisec
 DATEPARSE ( "yyyy-MM-dd HH:mm:ss", STR(DATEADD('second',int([Time (imu-imu_data.csv)]),#1970-01-01#)) )
 ```
 
-2. Create a calculating field "Time_Milliseconds
+2. Create calculating field "Time_Milliseconds
 Takes the timestamp and extracts the milliseconds. 
 
 ```
 TRIM( SPLIT( Str([Time (imu-imu_data.csv)]), ".", -1 ) )
 ```
 
-3. Create a calculating field "Time_Milliseconds
+3. Create calculating field "Time_Milliseconds
 Merges the time format and the milliseconds. 
 
 ```
