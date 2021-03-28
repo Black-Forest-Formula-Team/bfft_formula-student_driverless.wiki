@@ -2,9 +2,19 @@ After creating the PowerShell Scripts with its links, we are able to easily star
 
 ### startROS
 
-GIFS of windows 
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/demo/startROS.gif" width=1000>
+</p>
+
 
 ### stopROS
 
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/demo/stopROS.gif" width=1000>
+</p>
 
 ### getData 
+
+<p align="center">
+  <img src = "https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/demo/getData.gif" width=1000>
+</p>
