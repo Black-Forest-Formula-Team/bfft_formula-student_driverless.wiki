@@ -16,15 +16,31 @@ In our case, it is also important to filter out exactly the data that is relevan
 
 ### Data Sources 
 
-As A
+Wie bereits erwähnt, werden die CAN Daten bereits beim stoppen der aufzeichnung in CSV files umgewandelt. Es werden vier CSV files erstellt:
+
+* imu-gps_data.csv (liefert GPS-Daten der IMU)
+*imu-imu_data.csv (liefert restliche wichtige IMU-Daten wie Beschleunigungen und Drehraten)
+*imu-status_errors.csv (liefert error bits der IMU zurück)
+*can-unknown_ids.csv (liefert alle restlichen, über kann angeschlossenen sensoren über ihre CAN id zurück)
+
+
+
+
 ////// BILD datenjoin 
 ![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_source.png)
 
  
 ### Data Preprocessing
-Since Tableau cannot display UNIX Timestamp natively in milliseconds, some steps must be taken to display them in UTC Datetime.
 
- 
+#### Importing and joining the Data 
+
+After importing the data, the text file properties had to be manually adjusted once for each csv file. These were changed under the point "locale" from "German (Germany)" to "English (United States)", so that the correct column separator was taken over. To view the data in a context, they are linked by their UNIX timestamp as a full outer join.
+
+////// BILD datenjoin 
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_source.png)
+
+#### Convert UNIX timestamp to UTC Datetime
+Since Tableau cannot display UNIX Timestamp natively in milliseconds, some steps must be taken to display them in UTC Datetime.
 
 1. Create calculating field "Time_calc_imu":
 Converts ticks to the internal time format 'yyy-MM-dd HH:mm:ss' without milliseconds.
@@ -33,14 +49,14 @@ Converts ticks to the internal time format 'yyy-MM-dd HH:mm:ss' without millisec
 DATEPARSE ( "yyyy-MM-dd HH:mm:ss", STR(DATEADD('second',int([Time (imu-imu_data.csv)]),#1970-01-01#)) )
 ```
 
-2. Create calculating field "Time_Milliseconds
+2. Create calculating field "Time_Milliseconds":
 Takes the timestamp and extracts the milliseconds. 
 
 ```
 TRIM( SPLIT( Str([Time (imu-imu_data.csv)]), ".", -1 ) )
 ```
 
-3. Create calculating field "Time_Milliseconds
+3. Create calculating field "Total_Time_GPS"
 Merges the time format and the milliseconds. 
 
 ```
@@ -52,11 +68,33 @@ You can see the last three columns added in the section 'data sources' in Tablea
 
 ### Tableau Worksheets
 
-1.
-2.
-3.
-4.
+In order to be able to build different dashboards for different interest groups later on, the individual data must be presented in worksheets.
 
+For this purpose, the following worksheets were created with the data available so far:
+* Location (shows the route driven on the basis of data points in a map)
+* AccXYZ (Shows the acceleration over the recorded time period in the dimensions X,Y and Z)
+* RateXYZ (Shows the angular velocity rate over the recorded time in the dimensions X,Y and Z)
+*Unknown CAN IDs (Contains all other sensor values recorded via CAN over the recorded time period)
+
+The pictures show the structure of the wokrsheets:
+
+#### Location
+
+/////// Image 
+
+#### AccXYZ
+
+/////// Image 
+
+#### RateXYZ
+
+/////// Image 
+
+#### Unknown CAN IDs
+
+/////// Image 
+
+As you can see, the previously calculated UTC time values are entered in the column for the last three worksheets. In order to display these correctly, this must be changed to "Exact date" and the format for header and area must be set to user defined and 'hh:mm:ss.000', so that the UTC time values also contain the millisecond values.
 
 ### Tableau Dashboard
 
