@@ -6,7 +6,7 @@ The requirement is to use a powerful but user-friendly tool so that the followin
 Tableau is a visual analytics platform that facilitates the creation of interactive visual data in the form of charts, dashboards, or stories. These visualizations make it easy for non-technical analysts and end-users to transform data into understandable, interactive graphics.
 In our case, it is also important to filter out exactly the data that is relevant for the race team from the large amounts of data and to visualize it in such a way that insights and conclusions can be drawn from it.
 
-### Displayed Data
+### Displayed Data (so far)
 
 * Acceleration in X, Y, Z
 * Rate angular velocity in X, Y, Z
@@ -16,9 +16,7 @@ In our case, it is also important to filter out exactly the data that is relevan
 
 ### Data Sources 
 
-**TBD ERRORS**
-
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau data source.png)
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_source.png)
 
  
 ### Data Preprocessing
