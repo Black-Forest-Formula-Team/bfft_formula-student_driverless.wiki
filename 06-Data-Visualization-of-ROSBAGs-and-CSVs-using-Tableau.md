@@ -16,11 +16,13 @@ In our case, it is also important to filter out exactly the data that is relevan
 
 ### Data Sources 
 
+As A
+////// BILD datenjoin 
 ![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_source.png)
 
  
 ### Data Preprocessing
-Since Tableau UNIX cannot display Timestamp natively in milliseconds, some steps must be taken to display them in UTC Datetime.
+Since Tableau cannot display UNIX Timestamp natively in milliseconds, some steps must be taken to display them in UTC Datetime.
 
  
 
