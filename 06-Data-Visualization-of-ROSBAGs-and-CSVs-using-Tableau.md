@@ -74,7 +74,7 @@ For this purpose, the following worksheets were created with the data available 
 * Location (shows the route driven on the basis of data points in a map)
 * AccXYZ (Shows the acceleration over the recorded time period in the dimensions X,Y and Z)
 * RateXYZ (Shows the angular velocity rate over the recorded time in the dimensions X,Y and Z)
-*Unknown CAN IDs (Contains all other sensor values recorded via CAN over the recorded time period)
+* Unknown CAN IDs (Contains all other sensor values recorded via CAN over the recorded time period)
 
 The pictures show the structure of the wokrsheets:
 
