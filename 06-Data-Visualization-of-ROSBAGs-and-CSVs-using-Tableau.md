@@ -94,7 +94,10 @@ The pictures show the structure of the wokrsheets:
 
 /////// Image 
 
-As you can see, the previously calculated UTC time values are entered in the column for the last three worksheets. In order to display these correctly, this must be changed to "Exact date" and the format for header and area must be set to user defined and `hh:mm:ss.000`, so that the UTC time values also contain the millisecond values.
+As you can see, the previously calculated UTC time values are entered in the column for the last three worksheets. In order to display these correctly, this must be changed to "Exact date" and the format for header and area must be set to user defined in the following manner:  `hh:mm:ss.000`, so that the UTC time values also contain the millisecond values.
 
 ### Tableau Dashboard
 
+To give individual interest groups a quicker overall view of the data, the important values are combined in a dashboard. Below you can see this for the IMU data:
+
+////// BILD 
