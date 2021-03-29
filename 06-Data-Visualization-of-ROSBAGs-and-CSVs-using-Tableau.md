@@ -2,7 +2,7 @@
 
 Recording data is an important part of this project, but to provide real value to the racing team in the future, visualizing this incoming data is key.
 
-The requirement is to use a powerful but user-friendly tool so that the following students can easily understand, use, edit and continue the visualization. Therefore, we decided to use **Tableau** [Link](https://www.tableau.com/de-de). 
+The requirement is to use a powerful but user-friendly tool so that the following students can easily understand, use, edit and continue the visualization. Therefore, we decided to use **Tableau** ([Link])(https://www.tableau.com/de-de). 
 Tableau is a visual analytics platform that facilitates the creation of interactive visual data in the form of charts, dashboards, or stories. These visualizations make it easy for non-technical analysts and end-users to transform data into understandable, interactive graphics.
 In our case, it is also important to filter out exactly the data that is relevant for the race team from the large amounts of data and to visualize it in such a way that insights and conclusions can be drawn from it.
 
@@ -25,7 +25,7 @@ Wie bereits erwähnt, werden die CAN Daten bereits beim stoppen der aufzeichnung
 
 
 
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_join.png)
+![tableau_data_csv](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_csv.png)
 
  
 ### Data Preprocessing
@@ -35,7 +35,7 @@ Wie bereits erwähnt, werden die CAN Daten bereits beim stoppen der aufzeichnung
 After importing the data, the text file properties had to be manually adjusted once for each csv file. These were changed under the point "locale" from "German (Germany)" to "English (United States)", so that the correct column separator was taken over. To view the data in a context, they are linked by their UNIX timestamp as a full outer join. Likewise, the connection was set to "live".
 
 
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_source.png)
+![tableau_data_join](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_join.png)
 
 #### Convert UNIX timestamp to UTC Datetime
 Since Tableau cannot display UNIX Timestamp natively in milliseconds, some steps must be taken to display them in UTC Datetime.
@@ -62,7 +62,8 @@ DATEPARSE ( "yyyy-MM-dd HH:mm:ss.SSSSSSS", str([Time_calc_imu])+'.'+[Time_Millis
 ```
 
 You can see the last three columns added in the section 'data sources' in Tableau which should look like this for each CSV input now:
-![tableau_data_sources](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_sources.PNG)
+
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_calculated.png)
 
 ### Tableau Worksheets
 
@@ -78,19 +79,19 @@ The pictures show the structure of the wokrsheets:
 
 #### Location
 
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_location.png)
+![tableau_worksheet_location](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_location.png)
 
 #### AccXYZ
 
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_AccXYZ.png)
+![tableau_worksheet_AccXYZ](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_AccXYZ.png)
 
 #### AngVelRateXYZ
 
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_ AngVelRateXYZ.png)
+![tableau_worksheet_AngVelRateXYZ](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_AngVelRateXYZ.png)
 
 #### Unknown CAN IDs
 
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_ Unknown_CAN_IDs.png)
+![tableau_worksheet_Unknown_CAN_IDs](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_Unknown_CAN_IDs.png)
 
 As you can see, the previously calculated UTC time values are entered in the column for the last three worksheets. In order to display these correctly, this must be changed to "Exact date" and the format for header and area must be set to user defined in the following manner:  `hh:mm:ss.000`, so that the UTC time values also contain the millisecond values.
 
@@ -98,5 +99,4 @@ As you can see, the previously calculated UTC time values are entered in the col
 
 To give individual interest groups a quicker overall view of the data, the important values are combined in a dashboard. Below you can see this for the IMU data:
 
-
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_BFFT_Dashboard.png)
+![tableau_BFFT_Dashboard](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_BFFT_Dashboard.png)
