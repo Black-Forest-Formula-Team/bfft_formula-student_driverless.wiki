@@ -2,7 +2,7 @@
 
 Recording data is an important part of this project, but to provide real value to the racing team in the future, visualizing this incoming data is key.
 
-The requirement is to use a powerful but user-friendly tool so that the following students can easily understand, use, edit and continue the visualization. Therefore, we decided to use **Tableau** (https://www.tableau.com/de-de). 
+The requirement is to use a powerful but user-friendly tool so that the following students can easily understand, use, edit and continue the visualization. Therefore, we decided to use **Tableau** [Link](https://www.tableau.com/de-de). 
 Tableau is a visual analytics platform that facilitates the creation of interactive visual data in the form of charts, dashboards, or stories. These visualizations make it easy for non-technical analysts and end-users to transform data into understandable, interactive graphics.
 In our case, it is also important to filter out exactly the data that is relevant for the race team from the large amounts of data and to visualize it in such a way that insights and conclusions can be drawn from it.
 
@@ -25,18 +25,16 @@ Wie bereits erwähnt, werden die CAN Daten bereits beim stoppen der aufzeichnung
 
 
 
-
-////// BILD datenjoin 
-![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_source.png)
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_join.png)
 
  
 ### Data Preprocessing
 
 #### Importing and joining the Data 
 
-After importing the data, the text file properties had to be manually adjusted once for each csv file. These were changed under the point "locale" from "German (Germany)" to "English (United States)", so that the correct column separator was taken over. To view the data in a context, they are linked by their UNIX timestamp as a full outer join.
+After importing the data, the text file properties had to be manually adjusted once for each csv file. These were changed under the point "locale" from "German (Germany)" to "English (United States)", so that the correct column separator was taken over. To view the data in a context, they are linked by their UNIX timestamp as a full outer join. Likewise, the connection was set to "live".
 
-////// BILD datenjoin 
+
 ![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_data_source.png)
 
 #### Convert UNIX timestamp to UTC Datetime
@@ -73,26 +71,26 @@ In order to be able to build different dashboards for different interest groups 
 For this purpose, the following worksheets were created with the data available so far:
 * Location (shows the route driven on the basis of data points in a map)
 * AccXYZ (Shows the acceleration over the recorded time period in the dimensions X,Y and Z)
-* RateXYZ (Shows the angular velocity rate over the recorded time in the dimensions X,Y and Z)
+* AngVelRateXYZ (Shows the angular velocity rate over the recorded time in the dimensions X,Y and Z)
 * Unknown CAN IDs (Contains all other sensor values recorded via CAN over the recorded time period)
 
 The pictures show the structure of the wokrsheets:
 
 #### Location
 
-/////// Image 
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_location.png)
 
 #### AccXYZ
 
-/////// Image 
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_AccXYZ.png)
 
-#### RateXYZ
+#### AngVelRateXYZ
 
-/////// Image 
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_ AngVelRateXYZ.png)
 
 #### Unknown CAN IDs
 
-/////// Image 
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_worksheet_ Unknown_CAN_IDs.png)
 
 As you can see, the previously calculated UTC time values are entered in the column for the last three worksheets. In order to display these correctly, this must be changed to "Exact date" and the format for header and area must be set to user defined in the following manner:  `hh:mm:ss.000`, so that the UTC time values also contain the millisecond values.
 
@@ -100,4 +98,5 @@ As you can see, the previously calculated UTC time values are entered in the col
 
 To give individual interest groups a quicker overall view of the data, the important values are combined in a dashboard. Below you can see this for the IMU data:
 
-////// BILD 
+
+![tableau data source](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/tableau_BFFT_Dashboard.png)
