@@ -2,7 +2,7 @@
 
 Recording data is an important part of this project, but to provide real value to the racing team in the future, visualizing this incoming data is key.
 
-The requirement is to use a powerful but user-friendly tool so that the following students can easily understand, use, edit and continue the visualization. Therefore, we decided to use **Tableau** ([Link])(https://www.tableau.com/de-de). 
+The requirement is to use a powerful but user-friendly tool so that the following students can easily understand, use, edit and continue the visualization. Therefore, we decided to use **Tableau** ([Link](https://www.tableau.com/de-de)). 
 Tableau is a visual analytics platform that facilitates the creation of interactive visual data in the form of charts, dashboards, or stories. These visualizations make it easy for non-technical analysts and end-users to transform data into understandable, interactive graphics.
 In our case, it is also important to filter out exactly the data that is relevant for the race team from the large amounts of data and to visualize it in such a way that insights and conclusions can be drawn from it.
 
