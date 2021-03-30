@@ -8,6 +8,7 @@ git clone https://github.com/Black-Forest-Formula-Team/bfft_scripts.git
 
 ### Start autonomous system from Windows laptop
 Starts the ROS Core and launch file for the Data collection.
+
 _Double click on the startROS icon_
 
 
@@ -25,7 +26,7 @@ _Double click on the getData icon_
 
 ### Display Data in Tableau
 
-_open the data_visualization.twb fil_
+_open the data_visualization.twb file_
 
 
 ## Check Status of ROS Master and Nodes
