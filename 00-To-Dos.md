@@ -5,4 +5,4 @@
 4. Optimize Data Visualization Pipeline
 5. Code Coverage (Unit Tests, ...)
 6. CI Pipeline
-7. Wifi Connection AGX - Windows Laptop
+
