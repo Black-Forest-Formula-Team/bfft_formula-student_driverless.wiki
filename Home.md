@@ -4,7 +4,7 @@ You can find relevant information to this and sub-repositories of our team in th
 
 This repository lays the foundation for the future developments of autonomous features of the Black Forest Formula Team located in Offenburg. You can find an overview to get started in this ReadMe, for more information we suggest to refer to the [Wiki Pages](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/wiki) you can find on the side bar or footer.
 
-You can refer to the pages divided into chapters with the following main pages per chapter:
+If you like to get a general overview first you can refer to this Wiki divided into chapters with the following main pages per chapter:
 1. [[Setup of NVIDIA Jetson AGX Xavier | 01.0 Setup of NVIDIA Jetson AGX Xavier]]
 2. [[Setup Catkin Workspace | 02.0 Setup Catkin Workspace]]
 3. [[Build Process Catkin Workspace | 03.0 Build Process Catkin Workspace]]
