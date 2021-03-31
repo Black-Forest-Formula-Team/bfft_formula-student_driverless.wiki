@@ -4,10 +4,13 @@
 <p align="center">
 
 [[Home]] *|* 
-[[About|00.0 About]] *|*
-[[To Dos|00.1 To Dos]] *|*
-[[Project|00.2 System Architecture]] *|*
-[[Setup Guide|01.0 Setup of NVIDIA Jetson AGX Xavier]] *|*
+[[About the Project|00.0 About]] *|*
+[[AGX Setup|01.0 Setup of NVIDIA Jetson AGX Xavier]] *|*
+[[Catkin Setup|02.0 Setup Catkin Workspace]] *|*
+[[Build Catkin WS|03.0 Build Process Catkin Workspace]] *|*
+[[CAN data extraction|04.0 CAN bus messages to ROS topic extraction]] *|*
+[[System Automation|05.0 Automation of ROS startup using Bash Scripts]] *|*
+[[Wireless Control|06.0 Wireless Control]] *|*
 [[Data Visualization|07.0 Data Visualization of ROSBAGs and CSVs using Tableau]] *|*
 
   <a href="https://blackforestformula.hs-offenburg.de/">
