@@ -4,7 +4,7 @@
 <p align="center">
 
 [[Home]] *|* 
-[[About the Project|00.0 About]] *|*
+[[About|00.0 About]] *|*
 [[AGX Setup|01.0 Setup of NVIDIA Jetson AGX Xavier]] *|*
 [[Catkin Setup|02.0 Setup Catkin Workspace]] *|*
 [[Build Catkin WS|03.0 Build Process Catkin Workspace]] *|*
