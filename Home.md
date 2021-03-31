@@ -5,6 +5,13 @@ You can find relevant information to this and sub-repositories of our team in th
 This repository lays the foundation for the future developments of autonomous features of the Black Forest Formula Team located in Offenburg. You can find an overview to get started in this ReadMe, for more information we suggest to refer to the [Wiki Pages](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/wiki) you can find on the side bar or footer.
 
 You can refer to the pages divided into chapters with the following main pages per chapter:
+1. [[01.0 Setup of NVIDIA Jetson AGX Xavier]]
+2. [[02.0 Setup Catkin Workspace]]
+3. [[03.0 Build Process Catkin Workspace]]
+4. [[04.0 CAN bus messages to ROS topic extraction]]
+5. [[05.0 Automation of ROS startup using Bash Scripts]]
+6. [[06.0 Wireless Control]]
+7. [[07.0 Data Visualization of ROSBAGs and CSVs using Tableau]]
 
 ![bfft_autonomous_driving_setup_20210311](https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/bfft_autonomous_driving_setup_20210311.png)
 
