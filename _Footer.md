@@ -14,5 +14,5 @@
 [[Data Visualization|07.0 Data Visualization of ROSBAGs and CSVs using Tableau]]
 
   <a href="https://blackforestformula.hs-offenburg.de/">
-    <img alt="BFFT_Logo" title="BFFT" src="https://blackforestformula.hs-offenburg.de/assets/bff_logo.png" width="1000">
+    <img alt="BFFT_Logo" title="BFFT" src="https://github.com/Black-Forest-Formula-Team/bfft_formula-student_driverless/blob/main/img/bfft_logo_dark.svg" width="1000">
   </a>
